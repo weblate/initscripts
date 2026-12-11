@@ -1,226 +1,235 @@
 # Translators:
 # Dimitris Glezos <glezos@indifex.com>, 2011
 # Janis Ozolins <johnij@fedoraproject.org>, 2008
+# Rihards Prieditis <rprieditis@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2015-03-13 03:03+0000\n"
-"Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
-"Language-Team: Latvian (http://www.transifex.com/projects/p/fedora/language/"
-"lv/)\n"
+"PO-Revision-Date: 2026-12-11 17:13+0000\n"
+"Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <https://translate.fedoraproject.org/projects/fedora-"
+"sysv/initscripts/lv/>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
-"2);\n"
-"X-Generator: Zanata 4.6.2\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2;\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: ../network-scripts/ifdown:15 ../network-scripts/ifdown:22
 msgid "usage: ifdown <configuration>"
-msgstr "lietošana: ifdown <device name>"
+msgstr "lietošana: ifdown <konfigurācija>"
 
 #: ../network-scripts/ifdown:33 ../network-scripts/ifup:49
 msgid "Users cannot control this device."
-msgstr "Lietotāji nevar kontrolēt šo ierīci."
+msgstr "Lietotāji nevar vadīt šo ierīci."
 
 #: ../network-scripts/ifdown:40
 msgid ""
 "You are using 'ifdown' script provided by 'network-scripts', which are now "
 "deprecated."
 msgstr ""
+"Jūs izmantojat 'ifdown' skriptu no 'network-scripts', kas tagad ir "
+"novecojuši."
 
 #: ../network-scripts/ifdown:41 ../network-scripts/ifup:57
 #: ../etc/rc.d/init.d/network:53
 msgid "'network-scripts' will be removed from distribution in near future."
-msgstr ""
+msgstr "'network-scripts' tuvākajā laikā tiks izņemti no distributīva."
 
 #: ../network-scripts/ifdown:42 ../network-scripts/ifup:58
 msgid ""
 "It is advised to switch to 'NetworkManager' instead - it provides 'ifup/"
 "ifdown' scripts as well."
 msgstr ""
+"Ieteicams pāriet uz 'NetworkManager' — tas arī nodrošina 'ifup/ifdown' "
+"skriptus."
 
 #: ../network-scripts/ifdown-eth:46 ../network-scripts/ifdown-eth:52
 msgid ""
 "Device ${DEVICE} has MAC address ${FOUNDMACADDR}, instead of configured "
 "address ${HWADDR}. Ignoring."
 msgstr ""
+"Ierīcei ${DEVICE} ir MAC adrese ${FOUNDMACADDR}, nevis konfigurētā adrese $"
+"{HWADDR}. Tiek ignorēts."
 
 #: ../network-scripts/ifdown-routes:6
-#, fuzzy
 msgid "usage: ifdown-routes <net-device> [<nickname>]"
-msgstr "lietošana:·ifup-routes·<net-device>·[<nickname>]"
+msgstr "lietošana: ifdown-routes <tīkla-ierīce> [<segvārds>]"
 
 #: ../network-scripts/ifdown-sit:40 ../network-scripts/ifup-sit:58
 msgid ""
 "Device '$DEVICE' isn't supported here, use IPV6_AUTOTUNNEL setting and "
 "restart (IPv6) networking"
 msgstr ""
+"Ierīce '$DEVICE' šeit netiek atbalstīta; izmantojiet iestatījumu "
+"IPV6_AUTOTUNNEL un pārstartējiet (IPv6) tīklu"
 
 #: ../network-scripts/ifdown-tunnel:36 ../network-scripts/ifup-tunnel:68
 msgid "Device '$DEVICE' isn't supported as a valid GRE device name."
-msgstr ""
+msgstr "Ierīce '$DEVICE' netiek atbalstīta kā derīgs GRE ierīces nosaukums."
 
 #: ../network-scripts/ifup:30 ../network-scripts/ifup:38
 msgid "Usage: ifup <configuration>"
-msgstr "Lietošana: ifup <device name>"
+msgstr "Lietošana: ifup <konfigurācija>"
 
 #: ../network-scripts/ifup:37
 msgid "$0: configuration for ${1} not found."
-msgstr "$0: konfigurācija priekš ${1} nav atrasta."
+msgstr "$0: ${1} konfigurācija nav atrasta."
 
 #: ../network-scripts/ifup:56
 msgid ""
 "You are using 'ifup' script provided by 'network-scripts', which are now "
 "deprecated."
 msgstr ""
+"Jūs izmantojat 'ifup' skriptu no 'network-scripts', kas tagad ir novecojuši."
 
 #: ../network-scripts/ifup:87 ../network-scripts/ifup:102
 msgid "PHYSDEV should be set for device ${DEVICE}"
-msgstr ""
+msgstr "Ierīcei ${DEVICE} jāiestata PHYSDEV"
 
 #: ../network-scripts/ifup:110
 msgid "No 802.1Q VLAN support available in kernel for device ${DEVICE}"
-msgstr "Nav pieejams 802.1Q VLAN atbalsts kodolā, ierīcei ${DEVICE}"
+msgstr "Kodolā nav pieejams 802.1Q VLAN atbalsts ierīcei ${DEVICE}"
 
 #: ../network-scripts/ifup:117 ../network-scripts/ifup-eth:134
 msgid ""
 "$alias device ${DEVICE} does not seem to be present, delaying initialization."
 msgstr ""
+"$alias ierīce ${DEVICE}, šķiet, nav pieejama, inicializācija tiek atlikta."
 
 #: ../network-scripts/ifup:137
 msgid "ERROR: could not add vlan ${VID} as ${DEVICE} on dev ${PHYSDEV}"
-msgstr ""
+msgstr "KĻŪDA: neizdevās pievienot vlan ${VID} kā ${DEVICE} ierīcē ${PHYSDEV}"
 
 #: ../network-scripts/ifup-aliases:67
 msgid "usage: ifup-aliases <net-device> [<parent-config>]\n"
-msgstr "Lietošana: ifup-aliases <net-device> [<parent-config>]\n"
+msgstr "Lietošana: ifup-aliases <tīkla-ierīce> [<vecākkonfigurācija>]\n"
 
 #: ../network-scripts/ifup-aliases:119
 msgid "Missing config file $PARENTCONFIG."
-msgstr "Pazudis konfigurācijas fails $PARENTCONFIG."
+msgstr "Trūkst konfigurācijas datnes $PARENTCONFIG."
 
 #: ../network-scripts/ifup-aliases:169
 msgid "error in $FILE: invalid alias number"
-msgstr ""
+msgstr "kļūda datnē $FILE: nederīgs aizstājvārda numurs"
 
 #: ../network-scripts/ifup-aliases:179
 msgid "error in $FILE: already seen ipaddr $IPADDR in $ipseen"
-msgstr ""
+msgstr "kļūda datnē $FILE: ipaddr $IPADDR jau redzēts $ipseen"
 
 #: ../network-scripts/ifup-aliases:184
 msgid "error in $FILE: already seen device $parent_device:$DEVNUM in $devseen"
-msgstr ""
+msgstr "kļūda datnē $FILE: ierīce $parent_device:$DEVNUM jau redzēta $devseen"
 
 #: ../network-scripts/ifup-aliases:193
 msgid "error in $FILE: didn't specify device or ipaddr"
-msgstr "kļūda failā $FILE: nav norādīta ierīce vai ipaddr"
+msgstr "kļūda datnē $FILE: nav norādīta ierīce vai ipaddr"
 
 #: ../network-scripts/ifup-aliases:198
-#, fuzzy
 msgid "error iN $FILE: didn't specify netmask or prefix"
-msgstr "kļūda failā $FILE: nav norādīta ierīce vai ipaddr"
+msgstr "kļūda datnē $FILE: nav norādīta tīkla maska vai prefikss"
 
 #: ../network-scripts/ifup-aliases:238 ../network-scripts/ifup-aliases:249
 msgid "error in ifcfg-${parent_device}: files"
-msgstr "kļūda ifcfg-${parent_device}: failos"
+msgstr "kļūda datnē ifcfg-${parent_device}: datnes"
 
 #: ../network-scripts/ifup-aliases:269
 msgid ""
 "Determining if IP address ${IPADDR} is already in use for device "
 "${parent_device}…"
 msgstr ""
+"Nosaka, vai IP adrese ${IPADDR} jau tiek izmantota ierīcei ${parent_device}…"
 
 #: ../network-scripts/ifup-aliases:273
 msgid "Error, some other host ($ARPINGMAC) already uses address ${IPADDR}."
 msgstr ""
+"Kļūda: kāds cits resursdators ($ARPINGMAC) jau izmanto adresi ${IPADDR}."
 
 #: ../network-scripts/ifup-aliases:335
 msgid "error in $FILE: IPADDR_START and IPADDR_END don't agree"
-msgstr ""
+msgstr "kļūda datnē $FILE: IPADDR_START un IPADDR_END nesaskan"
 
 #: ../network-scripts/ifup-aliases:340
 msgid "error in $FILE: IPADDR_START greater than IPADDR_END"
-msgstr "kļūda iekš $FILE:·IPADDR_START·ir lielāka nekā·IPADDR_END"
+msgstr "kļūda datnē $FILE: IPADDR_START ir lielāks par IPADDR_END"
 
 #: ../network-scripts/ifup-ctc:36
 msgid "ERROR: ${DEVICE} did not come up!"
-msgstr ""
+msgstr "KĻŪDA: ${DEVICE} neieslēdzās!"
 
 #: ../network-scripts/ifup-eth:43
 msgid "Device ${DEVICE} has different MAC address than expected, ignoring."
-msgstr "Ierīcei ${DEVICE} ir savadāka MAC adrese, nekā gaidīts, ignorē."
+msgstr "Ierīcei ${DEVICE} ir cita MAC adrese, nekā gaidīts; tiek ignorēts."
 
 #: ../network-scripts/ifup-eth:51
 msgid "cannot create veth without peer"
-msgstr ""
+msgstr "nevar izveidot veth bez pāra ierīces"
 
 #: ../network-scripts/ifup-eth:127
 msgid "Device name does not seem to be present."
-msgstr ""
+msgstr "Ierīces nosaukums, šķiet, nav pieejams."
 
 #: ../network-scripts/ifup-eth:136
 msgid "Device ${DEVICE} does not seem to be present, delaying initialization."
-msgstr ""
+msgstr "Ierīce ${DEVICE}, šķiet, nav pieejama, inicializācija tiek atlikta."
 
 #: ../network-scripts/ifup-eth:232
 msgid "Determining IP information for ${DEVICE}..."
-msgstr "Nosaka IP informāciju ierīcei ${DEVICE}..."
+msgstr "Nosaka ierīces ${DEVICE} IP informāciju..."
 
 #: ../network-scripts/ifup-eth:234
 msgid " failed; no link present.  Check cable?"
-msgstr ""
+msgstr " neizdevās; nav savienojuma.  Pārbaudiet kabeli?"
 
 #: ../network-scripts/ifup-eth:241 ../network-scripts/ifup-eth:389
 msgid " done."
-msgstr " izdarīts."
+msgstr " gatavs."
 
 #: ../network-scripts/ifup-eth:244 ../network-scripts/ifup-eth:391
 msgid " failed."
-msgstr ""
+msgstr " neizdevās."
 
 #: ../network-scripts/ifup-eth:268
 msgid "Failed to bring up ${DEVICE}."
-msgstr ""
+msgstr "Neizdevās ieslēgt ${DEVICE}."
 
 #: ../network-scripts/ifup-eth:299
 msgid ""
 "Error, some other host ($ARPINGMAC) already uses address ${ipaddr[$idx]}."
 msgstr ""
+"Kļūda: kāds cits resursdators ($ARPINGMAC) jau izmanto adresi ${ipaddr[$idx]}"
+"."
 
 #: ../network-scripts/ifup-eth:306
-#, fuzzy
 msgid "Error adding address ${ipaddr[$idx]} for ${DEVICE}."
-msgstr "Kļūda pievienojot adresi ${IPADDR} ierīcei ${DEVICE}."
+msgstr "Kļūda, pievienojot adresi ${ipaddr[$idx]} ierīcei ${DEVICE}."
 
 #: ../network-scripts/ifup-eth:333
-#, fuzzy
 msgid "Error adding default gateway ${GATEWAY} for ${DEVICE}."
-msgstr "Kļūda pievienojot adresi ${IPADDR} ierīcei ${DEVICE}."
+msgstr "Kļūda, pievienojot noklusējuma vārteju ${GATEWAY} ierīcei ${DEVICE}."
 
 #: ../network-scripts/ifup-eth:338
 msgid "Error adding default gateway for ${REALDEVICE}."
-msgstr ""
+msgstr "Kļūda, pievienojot noklusējuma vārteju ierīcei ${REALDEVICE}."
 
 #: ../network-scripts/ifup-eth:376
-#, fuzzy
 msgid "Determining IPv6 information for ${DEVICE}..."
-msgstr "Nosaka IP informāciju ierīcei ${DEVICE}..."
+msgstr "Nosaka ierīces ${DEVICE} IPv6 informāciju..."
 
 #: ../network-scripts/ifup-ippp:33
 msgid "ipppd does not exist or is not executable"
-msgstr ""
+msgstr "ipppd neeksistē vai nav izpildāms"
 
 #: ../network-scripts/ifup-ippp:40
 msgid "isdnctrl does not exist or is not executable"
-msgstr ""
+msgstr "isdnctrl neeksistē vai nav izpildāms"
 
 #: ../network-scripts/ifup-ippp:46
 msgid "cannot list ISDN devices"
-msgstr ""
+msgstr "nevar uzskaitīt ISDN ierīces"
 
 #: ../network-scripts/ifup-ippp:55 ../network-scripts/ifup-ippp:60
 msgid "$*"
@@ -239,97 +248,108 @@ msgid ""
 "Warning: ipppd (kernel 2.4.x and below) doesn't support IPv6 using "
 "encapsulation 'syncppp'"
 msgstr ""
-"Brīdinājums: ipppd (kernelis 2.4.x un zemāk) neatbalsta IPv6 lietojot "
-"'syncppp' iekapsulēšanu"
+"Brīdinājums: ipppd (kodols 2.4.x un vecāks) neatbalsta IPv6 ar iekapsulēšanu "
+"'syncppp'"
 
 #: ../network-scripts/ifup-ippp:376
 msgid "Warning: link doesn't support IPv6 using encapsulation 'rawip'"
-msgstr ""
+msgstr "Brīdinājums: savienojums neatbalsta IPv6 ar iekapsulēšanu 'rawip'"
 
 #: ../network-scripts/ifup-ipv6:99
 msgid ""
 "Global IPv6 forwarding is enabled in configuration, but not currently "
 "enabled in kernel"
 msgstr ""
+"Globālā IPv6 pārsūtīšana konfigurācijā ir iespējota, bet kodolā pašlaik nav "
+"iespējota"
 
 #: ../network-scripts/ifup-ipv6:100 ../network-scripts/ifup-ipv6:119
 msgid "Please restart network with '/sbin/service network restart'"
-msgstr "Lūdzu pārstartējiet tīklu ar '/sbin/service·network·restart'"
+msgstr "Lūdzu, pārstartējiet tīklu ar '/sbin/service network restart'"
 
 #: ../network-scripts/ifup-ipv6:118
 msgid ""
 "Global IPv6 forwarding is disabled in configuration, but not currently "
 "disabled in kernel"
 msgstr ""
-"Globālā IPv6 pārsūtīšana atslēgta konfigurācijā, bet pašlaik navatslēgta "
-"kodolā"
+"Globālā IPv6 pārsūtīšana konfigurācijā ir atspējota, bet kodolā pašlaik nav "
+"atspējota"
 
 #: ../network-scripts/ifup-ipv6:157
 msgid ""
 "Cannot enable IPv6 privacy method '$IPV6_PRIVACY', not supported by kernel"
 msgstr ""
+"Nevar iespējot IPv6 privātuma metodi '$IPV6_PRIVACY', kodols to neatbalsta"
 
 #: ../network-scripts/ifup-ipv6:182
 msgid "Device 'tun6to4' (from '$DEVICE') is already up, shutdown first"
-msgstr ""
+msgstr "Ierīce 'tun6to4' (no '$DEVICE') jau ir ieslēgta, vispirms izslēdziet to"
 
 #: ../network-scripts/ifup-ipv6:209
 msgid "Given IPv4 address '$ipv4addr' is not globally usable"
-msgstr ""
+msgstr "Norādītā IPv4 adrese '$ipv4addr' nav lietojama globāli"
 
 #: ../network-scripts/ifup-ipv6:222
 msgid ""
 "IPv6to4 configuration needs an IPv4 address on related interface or "
 "otherwise specified"
 msgstr ""
+"IPv6to4 konfigurācijai nepieciešama IPv4 adrese saistītajā saskarnē vai "
+"citādi norādīta"
 
 #: ../network-scripts/ifup-ipv6:237
 msgid ""
 "Warning: configured MTU '$IPV6TO4_MTU' for 6to4 exceeds maximum limit of "
 "'$tunnelmtu', ignored"
 msgstr ""
+"Brīdinājums: 6to4 konfigurētais MTU '$IPV6TO4_MTU' pārsniedz maksimālo "
+"robežu '$tunnelmtu', tiek ignorēts"
 
 #: ../network-scripts/ifup-ipv6:251
 msgid "Warning: interface 'tun6to4' does not support 'IPV6_DEFAULTGW', ignored"
-msgstr "Uzmanību: saskarsme 'tun6to4' neatbalsta 'IPV6_DEFAULTGW',·ignorēts"
+msgstr ""
+"Brīdinājums: saskarne 'tun6to4' neatbalsta 'IPV6_DEFAULTGW', tiek ignorēts"
 
 #: ../network-scripts/ifup-ipv6:287
 msgid ""
 "Using 6to4 and RADVD IPv6 forwarding usually should be enabled, but it isn't"
 msgstr ""
-"Lietojot 6uz4 un RADVD parasti būtu jālieto IPv6 pārsūtīšana, bet tas tā nav"
+"Izmantojot 6to4 un RADVD, IPv6 pārsūtīšanai parasti jābūt iespējotai, bet tā "
+"nav"
 
 #: ../network-scripts/ifup-ipv6:300
 msgid "Error occurred while calculating the IPv6to4 prefix"
-msgstr "Kļūda aprēķinot prefiksu no IPv6 uz IPv4"
+msgstr "Aprēķinot IPv6to4 prefiksu, radās kļūda"
 
 #: ../network-scripts/ifup-ipv6:303
 msgid "radvd control enabled, but config is not complete"
-msgstr "radvd kontrole ieslēgta, bet konfigurācija nav pilnīga"
+msgstr "radvd vadība iespējota, bet konfigurācija nav pilnīga"
 
 #: ../network-scripts/ifup-ipv6:310
 msgid "6to4 configuration is not valid"
-msgstr "6to4 nederīga konfigurācija"
+msgstr "6to4 konfigurācija nav derīga"
 
 #: ../network-scripts/ifup-post:114
 msgid "/etc/resolv.conf was not updated: failed to create temporary file"
-msgstr ""
+msgstr "/etc/resolv.conf netika atjaunināts: neizdevās izveidot pagaidu datni"
 
 #: ../network-scripts/ifup-routes:8
 msgid "usage: ifup-routes <net-device> [<nickname>]"
-msgstr "lietošana:·ifup-routes·<net-device>·[<nickname>]"
+msgstr "lietošana: ifup-routes <tīkla-ierīce> [<segvārds>]"
 
 #: ../network-scripts/ifup-routes:26 ../network-scripts/ifup-routes:47
 msgid "Failed to add route ${line}, using ip route replace instead."
 msgstr ""
+"Neizdevās pievienot maršrutu ${line}, tā vietā tiek izmantots ip route "
+"replace."
 
 #: ../network-scripts/ifup-sit:63
 msgid "Missing remote IPv4 address of tunnel, configuration is not valid"
-msgstr ""
+msgstr "Trūkst tuneļa attālās IPv4 adreses, konfigurācija nav derīga"
 
 #: ../network-scripts/ifup-sit:71
 msgid "Device '$DEVICE' is already up, please shutdown first"
-msgstr ""
+msgstr "Ierīce '$DEVICE' jau ir ieslēgta, lūdzu, vispirms izslēdziet to"
 
 #: ../network-scripts/ifup-tunnel:61
 msgid "Invalid tunnel type $TYPE"
@@ -344,58 +364,69 @@ msgid ""
 "Both 'DHCP_HOSTNAME=${DHCP_HOSTNAME}' and 'DHCP_FQDN=${DHCP_FQDN}' are "
 "configured... Using DHCP_FQDN."
 msgstr ""
+"Ir konfigurēti gan 'DHCP_HOSTNAME=${DHCP_HOSTNAME}', gan 'DHCP_FQDN=$"
+"{DHCP_FQDN}'... Tiek izmantots DHCP_FQDN."
 
 #: ../network-scripts/network-functions:581
 msgid "Failed to set value '$value' [mode] to ${DEVICE} bonding device"
 msgstr ""
+"Neizdevās iestatīt vērtību '$value' [mode] apvienotajai ierīcei ${DEVICE}"
 
 #: ../network-scripts/network-functions:587
 msgid "Failed to set value '$value' [miimon] to ${DEVICE} bonding device"
 msgstr ""
+"Neizdevās iestatīt vērtību '$value' [miimon] apvienotajai ierīcei ${DEVICE}"
 
 #: ../network-scripts/network-functions:607
 msgid ""
 "Failed to set '$arp_ip' value [arp_ip_target] to ${DEVICE} bonding device"
 msgstr ""
+"Neizdevās iestatīt vērtību '$arp_ip' [arp_ip_target] apvienotajai ierīcei $"
+"{DEVICE}"
 
 #: ../network-scripts/network-functions:615
 msgid ""
 "Failed to set '$value' value [arp_ip_target] to ${DEVICE} bonding device"
 msgstr ""
+"Neizdevās iestatīt vērtību '$value' [arp_ip_target] apvienotajai ierīcei $"
+"{DEVICE}"
 
 #: ../network-scripts/network-functions:620
 msgid "Failed to set '$value' value [$key] to ${DEVICE} bonding device"
 msgstr ""
+"Neizdevās iestatīt vērtību '$value' [$key] apvienotajai ierīcei ${DEVICE}"
 
 #: ../network-scripts/network-functions:696
 msgid "DEBUG     "
-msgstr ""
+msgstr "ATKĻŪDE     "
 
 #: ../network-scripts/network-functions:699
 msgid "ERROR     "
-msgstr ""
+msgstr "KĻŪDA     "
 
 #: ../network-scripts/network-functions:702
 msgid "WARN      "
-msgstr ""
+msgstr "BRĪDIN.      "
 
 #: ../network-scripts/network-functions:705
 msgid "INFO      "
-msgstr ""
+msgstr "INFO      "
 
 #: ../network-scripts/network-functions-ipv6:58
 msgid "Missing parameter 'IPv6-network' (arg 1)"
-msgstr "Pazudis 'IPv6-network' (arg 1) parametrs"
+msgstr "Trūkst parametra 'IPv6-network' (1. arg.)"
 
 #: ../network-scripts/network-functions-ipv6:63
 msgid "Missing parameter 'IPv6-gateway' (arg 2)"
-msgstr "Pazudis 'IPv6-vārtejas' (arg 2) parametrs"
+msgstr "Trūkst parametra 'IPv6-gateway' (2. arg.)"
 
 #: ../network-scripts/network-functions-ipv6:88
 msgid ""
 "'No route to host' adding route '$networkipv6' via gateway '$gatewayipv6' "
 "through device '$device'"
 msgstr ""
+"'No route to host', pievienojot maršrutu '$networkipv6' caur vārteju "
+"'$gatewayipv6' ar ierīci '$device'"
 
 #: ../network-scripts/network-functions-ipv6:91
 msgid "Unknown error"
@@ -403,7 +434,7 @@ msgstr "Nezināma kļūda"
 
 #: ../network-scripts/network-functions-ipv6:116
 msgid "Tunnel device 'sit0' enabling didn't work"
-msgstr ""
+msgstr "Tuneļa ierīces 'sit0' iespējošana neizdevās"
 
 #: ../network-scripts/network-functions-ipv6:142
 #: ../network-scripts/network-functions-ipv6:205
@@ -420,11 +451,11 @@ msgstr ""
 #: ../network-scripts/network-functions-ipv6:923
 #: ../network-scripts/network-functions-ipv6:1056
 msgid "Missing parameter 'device' (arg 1)"
-msgstr "Pazudis 'device'·(arg·1) parametrs"
+msgstr "Trūkst parametra 'device' (1. arg.)"
 
 #: ../network-scripts/network-functions-ipv6:147
 msgid "Missing parameter 'IPv6-address' (arg 2)"
-msgstr "Pazudis 'IPv6-address'·(arg·2) parametrs"
+msgstr "Trūkst parametra 'IPv6-address' (2. arg.)"
 
 #: ../network-scripts/network-functions-ipv6:161
 msgid "Device '$device' doesn't exist"
@@ -432,159 +463,172 @@ msgstr "Ierīce '$device' neeksistē"
 
 #: ../network-scripts/network-functions-ipv6:167
 msgid "Device '$device' enabling didn't work"
-msgstr "Ierīce '$device' aktivizējot nedarbojas"
+msgstr "Ierīces '$device' iespējošana neizdevās"
 
 #: ../network-scripts/network-functions-ipv6:188
 msgid "Cannot add IPv6 address '$address' on dev '$device'"
-msgstr ""
+msgstr "Nevar pievienot IPv6 adresi '$address' ierīcei '$device'"
 
 #: ../network-scripts/network-functions-ipv6:345
 msgid "Missing parameter 'IPv4 address' (arg 1)"
-msgstr "Pazudis 'IPv4·address'·(arg·1) parametrs"
+msgstr "Trūkst parametra 'IPv4 address' (1. arg.)"
 
 #: ../network-scripts/network-functions-ipv6:385
 msgid "Missing parameter 'address' (arg 1)"
-msgstr "Pazudis 'address' (arg 1) parametrs"
+msgstr "Trūkst parametra 'address' (1. arg.)"
 
 #: ../network-scripts/network-functions-ipv6:396
 msgid "Given address '$addr' is not a global IPv4 one (arg 1)"
-msgstr ""
+msgstr "Norādītā adrese '$addr' nav globāla IPv4 adrese (1. arg.)"
 
 #: ../network-scripts/network-functions-ipv6:400
 msgid "Given address '$addr' is not a valid IPv4 one (arg 1)"
-msgstr "Dotā adrese '$addr' neder kā IPv4 adrese(arg 1)"
+msgstr "Norādītā adrese '$addr' nav derīga IPv4 adrese (1. arg.)"
 
 #: ../network-scripts/network-functions-ipv6:434
 msgid "Missing parameter 'global IPv4 address' (arg 2)"
-msgstr "Pazudis 'globālās IPv4 adreses' (arg 2)parametrs"
+msgstr "Trūkst parametra 'global IPv4 address' (2. arg.)"
 
 #: ../network-scripts/network-functions-ipv6:440
 #: ../network-scripts/network-functions-ipv6:497
 #: ../network-scripts/network-functions-ipv6:536
 msgid "Given device '$device' is not supported (arg 1)"
-msgstr "Dotā ierīce '$device' nav atbalstīta (arg 1)"
+msgstr "Norādītā ierīce '$device' netiek atbalstīta (1. arg.)"
 
 #: ../network-scripts/network-functions-ipv6:530
 msgid "Missing parameter 'local IPv4 address' (arg 2)"
-msgstr "Pazudis 'local IPv4 address' (arg 2) parametrs"
+msgstr "Trūkst parametra 'local IPv4 address' (2. arg.)"
 
 #: ../network-scripts/network-functions-ipv6:572
 msgid "Missing parameter 'IPv4-tunnel address' (arg 2)"
-msgstr "Pazudis 'IPv4-tunnel·address'·(arg·2) parametrs"
+msgstr "Trūkst parametra 'IPv4-tunnel address' (2. arg.)"
 
 #: ../network-scripts/network-functions-ipv6:592
 msgid ""
 "Given remote address '$addressipv4tunnel' on tunnel device '$device' is "
 "already configured on device '$devnew'"
 msgstr ""
+"Norādītā attālā adrese '$addressipv4tunnel' tuneļa ierīcē '$device' jau ir "
+"konfigurēta ierīcē '$devnew'"
 
 #: ../network-scripts/network-functions-ipv6:605
 msgid "Tunnel device '$device' creation didn't work"
-msgstr ""
+msgstr "Tuneļa ierīces '$device' izveide neizdevās"
 
 #: ../network-scripts/network-functions-ipv6:612
 msgid "Tunnel device '$device' bringing up didn't work"
-msgstr ""
+msgstr "Tuneļa ierīces '$device' ieslēgšana neizdevās"
 
 #: ../network-scripts/network-functions-ipv6:708
 msgid "Missing parameter 'selection' (arg 2)"
-msgstr "Pazudis 'selection'·(arg·2) parametrs"
+msgstr "Trūkst parametra 'selection' (2. arg.)"
 
 #: ../network-scripts/network-functions-ipv6:712
 msgid "Unsupported selection '$selection' specified (arg 2)"
-msgstr ""
+msgstr "Norādīta neatbalstīta izvēle '$selection' (2. arg.)"
 
 #: ../network-scripts/network-functions-ipv6:800
 msgid "Missing parameter 'IPv6 MTU' (arg 2)"
-msgstr "Pazudis 'IPv6·MTU'·(arg·2) parametrs"
+msgstr "Trūkst parametra 'IPv6 MTU' (2. arg.)"
 
 #: ../network-scripts/network-functions-ipv6:806
 msgid "Given IPv6 MTU '$ipv6_mtu' is out of range"
-msgstr ""
+msgstr "Norādītais IPv6 MTU '$ipv6_mtu' ir ārpus diapazona"
 
 #: ../network-scripts/network-functions-ipv6:843
 msgid "Given IPv6 default gateway '$address' is not in proper format"
-msgstr "Dotās IPv6 noklusētās vārtejas adrese '$address' nepareizā formātā"
+msgstr "Norādītā IPv6 noklusējuma vārteja '$address' nav pareizā formātā"
 
 #: ../network-scripts/network-functions-ipv6:849
 msgid ""
 "Given IPv6 default gateway '$address' has scope '$device_scope' defined, "
 "given default gateway device '$device' will be not used"
 msgstr ""
+"Norādītajai IPv6 noklusējuma vārtejai '$address' ir definēts tvērums "
+"'$device_scope', norādītā noklusējuma vārtejas ierīce '$device' netiks "
+"izmantota"
 
 #: ../network-scripts/network-functions-ipv6:857
 msgid ""
 "Given IPv6 default gateway '$address' is link-local, but no scope or gateway "
 "device is specified"
 msgstr ""
+"Norādītā IPv6 noklusējuma vārteja '$address' ir link-local, bet nav norādīts "
+"ne tvērums, ne vārtejas ierīce"
 
 #: ../network-scripts/network-functions-ipv6:897
 msgid "Given IPv6 default device '$device' requires an explicit nexthop"
 msgstr ""
+"Norādītajai IPv6 noklusējuma ierīcei '$device' nepieciešams eksplicīts "
+"nākamais lēciens (nexthop)"
 
 #: ../network-scripts/network-functions-ipv6:900
 msgid "Given IPv6 default device '$device' doesn't exist or isn't up"
-msgstr ""
+msgstr "Norādītā IPv6 noklusējuma ierīce '$device' neeksistē vai nav ieslēgta"
 
 #: ../network-scripts/network-functions-ipv6:906
 msgid "No parameters given to setup a default route"
-msgstr "Nav iedoti parametri, iestatīt noklusēto maršrutu"
+msgstr "Nav norādīti parametri noklusējuma maršruta iestatīšanai"
 
 #: ../network-scripts/network-functions-ipv6:961
 msgid "No reason given for sending trigger to radvd"
-msgstr ""
+msgstr "Nav norādīts iemesls trigera sūtīšanai uz radvd"
 
 #: ../network-scripts/network-functions-ipv6:966
 msgid "Unsupported reason '$reason' for sending trigger to radvd"
-msgstr ""
+msgstr "Neatbalstīts iemesls '$reason' trigera sūtīšanai uz radvd"
 
 #: ../network-scripts/network-functions-ipv6:995
 msgid "Unsupported mechanism '$mechanism' for sending trigger to radvd"
-msgstr ""
+msgstr "Neatbalstīts mehānisms '$mechanism' trigera sūtīšanai uz radvd"
 
 #: ../network-scripts/network-functions-ipv6:1007
 msgid "Given pidfile '$pidfile' doesn't exist, cannot send trigger to radvd"
-msgstr ""
+msgstr "Norādītā PID datne '$pidfile' neeksistē, nevar nosūtīt trigeri uz radvd"
 
 #: ../network-scripts/network-functions-ipv6:1016
 msgid "Pidfile '$pidfile' is empty, cannot send trigger to radvd"
-msgstr ""
+msgstr "PID datne '$pidfile' ir tukša, nevar nosūtīt trigeri uz radvd"
 
 #: ../network-scripts/network-functions-ipv6:1033
 msgid "radvd not (properly) installed, triggering failed"
-msgstr ""
+msgstr "radvd nav (pareizi) instalēts, trigera sūtīšana neizdevās"
 
 #: ../network-scripts/network-functions-ipv6:1068
 msgid "Duplicate Address Detection: Duplicate addresses detected"
-msgstr ""
+msgstr "Dublētu adrešu noteikšana: atrastas dublētas adreses"
 
 #: ../network-scripts/network-functions-ipv6:1069
 msgid "Duplicate Address Detection: Please, fix your network configuration"
-msgstr ""
+msgstr "Dublētu adrešu noteikšana: lūdzu, izlabojiet tīkla konfigurāciju"
 
 #: ../network-scripts/network-functions-ipv6:1073
 msgid ""
 "Waiting for interface ${device} IPv6 address(es) to leave the 'tentative' "
 "state"
 msgstr ""
+"Gaida, līdz saskarnes ${device} IPv6 adrese(s) iziet no stāvokļa 'tentative'"
 
 #: ../network-scripts/network-functions-ipv6:1081
 msgid "Some IPv6 address(es) of ${device} remain still in 'tentative' state"
-msgstr ""
+msgstr "Dažas ${device} IPv6 adreses joprojām ir stāvoklī 'tentative'"
 
 #: ../network-scripts/network-functions-ipv6:1082
 msgid "Run 'ip -6 addr show dev ${device} tentative' for more info"
 msgstr ""
+"Plašākai informācijai izpildiet 'ip -6 addr show dev ${device} tentative'"
 
 #: ../usr/sbin/service:50 ../usr/sbin/service:66
 msgid "Support for initscripts isn't installed"
-msgstr ""
+msgstr "initscripts atbalsts nav instalēts"
 
 #: ../usr/sbin/service:108
 msgid ""
 "Redirecting to /bin/systemctl ${ACTION} ${SERVICE_MANGLED}${OPTIONS:"
 "+ }${OPTIONS}"
 msgstr ""
+"Pāradresē uz /bin/systemctl ${ACTION} ${SERVICE_MANGLED}${OPTIONS:+ }$"
+"{OPTIONS}"
 
 #: ../usr/sbin/service:111
 msgid ""
@@ -592,107 +636,104 @@ msgid ""
 "try-restart, reload, reload-or-restart, try-reload-or-restart, force-reload, "
 "status, condrestart). For other actions, please try to use systemctl."
 msgstr ""
+"Komanda service atbalsta tikai pamata LSB darbības (start, stop, restart, "
+"try-restart, reload, reload-or-restart, try-reload-or-restart, force-reload, "
+"status, condrestart). Citām darbībām, lūdzu, izmantojiet systemctl."
 
 #: ../etc/rc.d/init.d/functions:33
-#, fuzzy
 msgid "Starting $prog (via systemctl): "
-msgstr "Startē $progbase: "
+msgstr "Palaiž $prog (ar systemctl): "
 
 #: ../etc/rc.d/init.d/functions:36
-#, fuzzy
 msgid "Stopping $prog (via systemctl): "
-msgstr "Apstādina $prog dēmonu: "
+msgstr "Aptur $prog (ar systemctl): "
 
 #: ../etc/rc.d/init.d/functions:39
-#, fuzzy
 msgid "Reloading $prog configuration (via systemctl): "
-msgstr "Pārlādē $prog konfigurāciju: "
+msgstr "Pārlādē $prog konfigurāciju (ar systemctl): "
 
 #: ../etc/rc.d/init.d/functions:42
-#, fuzzy
 msgid "Restarting $prog (via systemctl): "
-msgstr "Pārstartē $prog: "
+msgstr "Pārstartē $prog (ar systemctl): "
 
 #: ../etc/rc.d/init.d/functions:52
 msgid "Reloading systemd: "
-msgstr ""
+msgstr "Pārlādē systemd: "
 
 #: ../etc/rc.d/init.d/functions:236 ../etc/rc.d/init.d/functions:274
 msgid "$0: Usage: daemon [+/-nicelevel] {program}"
-msgstr "$0: Lietošana: daemon [+/-nicelevel] {program}"
+msgstr "$0: Lietošana: daemon [+/-nice_līmenis] {programma}"
 
 #: ../etc/rc.d/init.d/functions:304
 msgid "$base startup"
-msgstr ""
+msgstr "$base palaišana"
 
 #: ../etc/rc.d/init.d/functions:314 ../etc/rc.d/init.d/functions:324
 #: ../etc/rc.d/init.d/functions:333
-#, fuzzy
-#| msgid "Usage: killproc [-p pidfile] [ -d delay] {program} [-signal]"
 msgid ""
 "Usage: killproc [-p {pidfile} [-b {binary}]] [-d {delay}] {program} [-signal]"
-msgstr "Lietošana:·killproc·[-p·pidfile]·[·-d·delay]·{program}·[-signal]"
+msgstr ""
+"Lietošana: killproc [-p {pid_fails} [-b {binārais}]] [-d {aizture}] "
+"{programma} [-signāls]"
 
 #: ../etc/rc.d/init.d/functions:323 ../etc/rc.d/init.d/functions:450
 msgid "-b option can be used only with -p"
-msgstr ""
+msgstr "opciju -b var izmantot tikai ar -p"
 
 #: ../etc/rc.d/init.d/functions:353 ../etc/rc.d/init.d/functions:363
 #: ../etc/rc.d/init.d/functions:378
 msgid "$base shutdown"
-msgstr ""
+msgstr "$base izslēgšana"
 
 #: ../etc/rc.d/init.d/functions:369
 msgid "$base $killlevel"
-msgstr "$base·$killlevel"
+msgstr "$base $killlevel"
 
 #: ../etc/rc.d/init.d/functions:396
 msgid "Usage: pidfileofproc {program}"
-msgstr "Lietošana: pidfileofproc {program}"
+msgstr "Lietošana: pidfileofproc {programma}"
 
 #: ../etc/rc.d/init.d/functions:411
-#, fuzzy
-#| msgid "Usage: pidofproc [-p pidfile] {program}"
 msgid "Usage: pidofproc [-p {pidfile}] {program}"
-msgstr "Lietošana:·pidofproc·[-p·pidfile]·{program}"
+msgstr "Lietošana: pidofproc [-p {pid_fails}] {programma}"
 
 #: ../etc/rc.d/init.d/functions:437 ../etc/rc.d/init.d/functions:451
-#, fuzzy
-#| msgid "Usage: status [-p pidfile] {program}"
 msgid "Usage: status [-p {pidfile}] [-l {lockfile}] [-b {binary}] {program}"
-msgstr "Lietošana:·status·[-p·pidfile]·{program}"
+msgstr ""
+"Lietošana: status [-p {pid_fails}] [-l {slēguma_fails}] [-b {binārais}] "
+"{programma}"
 
 #: ../etc/rc.d/init.d/functions:478 ../etc/rc.d/init.d/functions:484
 msgid "${base} (pid $pid) is running..."
-msgstr "${base}·(pid·$pid) darbojas..."
+msgstr "${base} (pid $pid) darbojas..."
 
 #: ../etc/rc.d/init.d/functions:488
 msgid "${base} dead but pid file exists"
-msgstr ""
+msgstr "${base} ir beidzis darbu, bet PID datne eksistē"
 
 #: ../etc/rc.d/init.d/functions:492
 msgid "${base} status unknown due to insufficient privileges."
-msgstr ""
+msgstr "${base} statuss nav zināms nepietiekamu privilēģiju dēļ."
 
 #: ../etc/rc.d/init.d/functions:501
 msgid "${base} dead but subsys locked"
-msgstr ""
+msgstr "${base} ir beidzis darbu, bet subsys ir bloķēts"
 
 #: ../etc/rc.d/init.d/functions:504
 msgid "${base} is stopped"
-msgstr ""
+msgstr "${base} ir apturēts"
 
 #: ../etc/rc.d/init.d/functions:512
 msgid "  OK  "
-msgstr ""
+msgstr "  OK  "
 
 #: ../etc/rc.d/init.d/functions:523
 msgid "FAILED"
-msgstr ""
+msgstr "KĻŪDA"
 
 #: ../etc/rc.d/init.d/functions:534
 msgid "PASSED"
-msgstr ""
+msgstr "GARĀM"
 
 #: ../etc/rc.d/init.d/functions:545
 msgid "WARNING"
@@ -700,56 +741,59 @@ msgstr "BRĪDINĀJUMS"
 
 #: ../etc/rc.d/init.d/functions:595
 msgid "$STRING"
-msgstr ""
+msgstr "$STRING"
 
 #: ../etc/rc.d/init.d/network:52
 msgid ""
 "You are using 'network' service provided by 'network-scripts', which are now "
 "deprecated."
 msgstr ""
+"Jūs izmantojat 'network' pakalpojumu no 'network-scripts', kas tagad ir "
+"novecojuši."
 
 #: ../etc/rc.d/init.d/network:54
 msgid ""
 "It is advised to switch to 'NetworkManager' instead for network management."
-msgstr ""
+msgstr "Tīkla pārvaldībai ieteicams pāriet uz 'NetworkManager'."
 
 #: ../etc/rc.d/init.d/network:77
 msgid "Bringing up loopback interface: "
-msgstr ""
+msgstr "Ieslēdz atgriezeniskās cilpas saskarni: "
 
 #: ../etc/rc.d/init.d/network:81
 msgid "No 802.1Q VLAN support available in kernel."
-msgstr "Nav 802.1Q VLAN atbalsts pieejams kodolā."
+msgstr "Kodolā nav pieejams 802.1Q VLAN atbalsts."
 
 #: ../etc/rc.d/init.d/network:132 ../etc/rc.d/init.d/network:139
 msgid "Bringing up interface $i: "
-msgstr ""
+msgstr "Ieslēdz saskarni $i: "
 
 #: ../etc/rc.d/init.d/network:151
-#, fuzzy
 msgid "Legacy static-route support not available: /sbin/route not found"
-msgstr "Tilta atbalsts nav pieejams: brctl nav atrasts"
+msgstr ""
+"Mantotais statisko maršrutu atbalsts nav pieejams: /sbin/route nav atrasts"
 
 #: ../etc/rc.d/init.d/network:178
 msgid ""
 "Target is not reachable, but timeout was already reached. Continuing anyway."
 msgstr ""
+"Mērķis nav sasniedzams, bet noildze jau ir iestājusies. Turpina tik un tā."
 
 #: ../etc/rc.d/init.d/network:189
 msgid "rootfs or /usr is on network filesystem, leaving network up"
-msgstr ""
+msgstr "rootfs vai /usr atrodas tīkla datņu sistēmā, tīkls netiek izslēgts"
 
 #: ../etc/rc.d/init.d/network:199
 msgid "system is shutting down, leaving interfaces up as requested"
-msgstr ""
+msgstr "sistēma tiek izslēgta, saskarnes pēc pieprasījuma paliek ieslēgtas"
 
 #: ../etc/rc.d/init.d/network:249
 msgid "Shutting down interface $i: "
-msgstr "Izslēdz saskarsmi $i: "
+msgstr "Izslēdz saskarni $i: "
 
 #: ../etc/rc.d/init.d/network:255
 msgid "Shutting down loopback interface: "
-msgstr "Izslēdz atcilpas ierīci: "
+msgstr "Izslēdz atgriezeniskās cilpas saskarni: "
 
 #: ../etc/rc.d/init.d/network:267
 msgid "Configured devices:"
@@ -760,10 +804,8 @@ msgid "Currently active devices:"
 msgstr "Pašlaik aktīvās ierīces:"
 
 #: ../etc/rc.d/init.d/network:280
-#, fuzzy
-#| msgid "Usage: $0 {start|stop|status|restart|reload|force-reload}"
 msgid "Usage: $0 {start|stop|status|restart|force-reload}"
-msgstr "Lietošana:·$0·{start|stop|status|restart|reload|force-reload}"
+msgstr "Lietošana: $0 {start|stop|status|restart|force-reload}"
 
 #, fuzzy
 #~| msgid "Usage: killproc [-p pidfile] [ -d delay] {program} [-signal]"
