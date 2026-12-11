@@ -8,13 +8,13 @@
 # Terry Chuang <tchuang@redhat.com>, 2008, 2009
 # Walter Cheuk <wwycheuk@netvigator.com>, 2006
 # Cheng-Chia Tseng <pswo10680@gmail.com>, 2017. #zanata
-# hsu zangmen <chzang55@gmail.com>, 2025.
+# hsu zangmen <chzang55@gmail.com>, 2025, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2025-04-06 16:53+0000\n"
+"PO-Revision-Date: 2026-12-09 06:18+0000\n"
 "Last-Translator: hsu zangmen <chzang55@gmail.com>\n"
 "Language-Team: Chinese (Traditional) <https://translate.fedoraproject.org/"
 "projects/fedora-sysv/initscripts/zh_TW/>\n"
@@ -23,7 +23,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.10.4\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: ../network-scripts/ifdown:15 ../network-scripts/ifdown:22
 msgid "usage: ifdown <configuration>"
@@ -201,7 +201,7 @@ msgstr "錯誤，有些其他主機 ($ARPINGMAC) 已經使用 ${ipaddr[$idx]} �
 
 #: ../network-scripts/ifup-eth:306
 msgid "Error adding address ${ipaddr[$idx]} for ${DEVICE}."
-msgstr "加入 ${IPADDR} 位址到 ${DEVICE} 裝置時發生錯誤。"
+msgstr "加入${ipaddr[$idx]}位址到 ${DEVICE} 裝置時發生錯誤。"
 
 #: ../network-scripts/ifup-eth:333
 msgid "Error adding default gateway ${GATEWAY} for ${DEVICE}."
@@ -322,7 +322,7 @@ msgstr "用法：ifup-routes <net-device> [<nickname>]"
 
 #: ../network-scripts/ifup-routes:26 ../network-scripts/ifup-routes:47
 msgid "Failed to add route ${line}, using ip route replace instead."
-msgstr "新增路由 ${line} 失敗，使用 IP 路由進行取代。"
+msgstr "新增路由 ${line} 失敗，使用 ip route replace 進行取代。"
 
 #: ../network-scripts/ifup-sit:63
 msgid "Missing remote IPv4 address of tunnel, configuration is not valid"
